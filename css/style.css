@@ -1,0 +1,57 @@
+.height_menu {
+    height: auto;
+    padding-bottom: 110px; 
+    background-color: pink;
+}
+
+.page-height-main {
+    height: auto;
+    padding-bottom: 80px;  
+}
+
+.page-height-main:hover, 
+.content:hover,
+.extra-content:hover,
+.related-images:hover,
+.more-content:hover,
+.height_menu:hover {
+
+    transition: 0.5s;
+    cursor: pointer;
+    box-shadow: 0 5px 5px rgba(196, 44, 127, 0.733);
+    color: white;
+    transform: rotate(3deg);
+}
+
+.page-footer:hover,
+.header:hover {
+
+    transition: 0.5s;
+    cursor: pointer;
+    box-shadow: 0 5px 5px rgba(196, 44, 127, 0.733);
+    color: white;
+}
+
+.page-height-sidebar {
+    height: auto;
+    word-wrap: break-word;
+    margin-top: -100px; 
+}
+.page-height-sidebar .content{
+     padding-bottom: 150px;
+     background-color: rgb(115, 165, 41);
+}
+
+.more-content {
+    background-color: pink;
+}
+.page-footer {
+    background-color: orangered;
+    padding: 10px;
+}
+
+@media(max-width:768px) {
+    .page-height-sidebar {
+        margin-top: 3px;
+    }
+}
